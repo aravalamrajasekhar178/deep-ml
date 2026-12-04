@@ -13,13 +13,14 @@ def linear_regression_gradient_descent(X: np.ndarray, y: np.ndarray, alpha: floa
     Returns:
         Learned weights as a 1D array of shape (n,)
     """
+    m,n=X.shape 
     x=X 
-    m,n=x.shape
     x=x.reshape(m,n) 
     y=y.reshape(m,1) 
-    theta=np.zeros((n,1))
+    theta=np.zeros((n,1)) 
     for i in range(iterations):
         err=x@theta-y 
-        grad=(x.T@err)/m
-        theta-=alpha*grad 
+        err=x.T@err 
+        err=err/m 
+        theta-=alpha*err 
     return theta.flatten()
