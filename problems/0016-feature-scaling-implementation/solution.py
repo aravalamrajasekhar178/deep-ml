@@ -6,9 +6,8 @@ def feature_scaling(data: np.ndarray) -> (np.ndarray, np.ndarray):
     std=np.std(data,axis=0,ddof=0)
     mini=np.min(data,axis=0)
     maxi=np.max(data,axis=0)
-    standardized_data=(data-mean)/std
+    standardized_data=(data-mean)/std 
     normalized_data=(data-mini)/(maxi-mini)
-    standardized_data=np.round(standardized_data,4) 
-    normalized_data=np.round(normalized_data,4) 
-
-    return standardized_data,normalized_data
+    standardized_data=np.round(standardized_data,4)
+    normalized_data=np.round(normalized_data,4)
+    return standardized_data, normalized_data
