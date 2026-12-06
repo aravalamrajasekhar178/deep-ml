@@ -14,26 +14,27 @@ def k_fold_cross_validation(n_samples: int, k: int = 5, shuffle: bool = True) ->
         List of (train_indices, test_indices) tuples
     """
     # Your code here
-    indices=np.arange(n_samples) 
+    indices=np.arange(n_samples)
     if shuffle:
-        np.random.shuffle(indices) 
+        np.random.shuffle(indices)
     fold_size=[n_samples//k]*k 
     for i in range(n_samples%k):
         fold_size[i]+=1 
-    folds=[] 
-    st=0 
+    folds=[]
+    st=0
     for i in fold_size:
         en=st+i 
-        folds.append(indices[st:en].tolist()) 
+        folds.append(indices[st:en].tolist())
         st=en 
-    results=[]
+    ans=[]
     for i in range(k):
         test_data=folds[i] 
         train_data=[]
         for j in range(k):
             if j!=i:
                 train_data+=folds[j] 
-        results.append((train_data[:],test_data[:]))
-    return results
+        ans.append((train_data[:],test_data[:]))
+    return ans
+
 
     pass
