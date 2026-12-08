@@ -5,13 +5,12 @@ def softmax(scores: list[float]) -> list[float]:
     maxi=max(scores) 
     n=len(scores) 
     for i in range(n):
-        scores[i]=scores[i]-maxi 
+        scores[i]-=maxi 
+    l1=[]
     t=0 
     for i in scores:
         t+=math.exp(i) 
-    l1=[]
     for i in scores:
-        e=math.exp(i) 
-        l1.append(e/t)
+        l1.append(math.exp(i)/t)
     return l1
     pass
