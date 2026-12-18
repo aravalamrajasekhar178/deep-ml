@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:13:00.665Z",
+  "generated_at": "2026-12-18T16:15:18.427Z",
   "items": {
     "problem:112": {
       "kind": "problem",
@@ -218,7 +218,7 @@
       "url": "https://www.deep-ml.com/problems/883",
       "path": "problems/0883-implement-a-linear-layer-forward-pass-with-matrix-multiplication",
       "first_solved_at": "2026-12-18T16:12:59.715Z",
-      "last_pushed_at": "2026-12-18T16:12:59.715Z",
+      "last_pushed_at": "2026-12-18T16:15:17.358Z",
       "language": "python",
       "lines": 7
     }
