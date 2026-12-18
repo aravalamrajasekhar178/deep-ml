@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:03:46.962Z",
+  "generated_at": "2026-12-18T14:04:00.440Z",
   "items": {
     "problem:112": {
       "kind": "problem",
@@ -179,7 +179,7 @@
       "url": "https://www.deep-ml.com/problems/880",
       "path": "problems/0880-create-a-float-tensor-from-a-python-list",
       "first_solved_at": "2026-12-18T13:49:26.571Z",
-      "last_pushed_at": "2026-12-18T14:03:45.891Z",
+      "last_pushed_at": "2026-12-18T14:03:59.414Z",
       "language": "python",
       "lines": 7
     }
