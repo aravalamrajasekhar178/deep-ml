@@ -9,6 +9,6 @@ class LinearRegression(nn.Module):
         pass
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
-        # TODO: return the output of the linear layer
-        return self.linear(x) 
+        # TODO: return the o))
+        return self.linear(x)   
         pass
