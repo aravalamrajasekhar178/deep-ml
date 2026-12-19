@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:15:18.427Z",
+  "generated_at": "2026-12-19T06:28:13.913Z",
   "items": {
     "problem:112": {
       "kind": "problem",
@@ -221,6 +221,19 @@
       "last_pushed_at": "2026-12-18T16:15:17.358Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:884": {
+      "kind": "problem",
+      "id": "884",
+      "title": "Compute a Gradient with PyTorch Autograd",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/884",
+      "path": "problems/0884-compute-a-gradient-with-pytorch-autograd",
+      "first_solved_at": "2026-12-19T06:28:12.566Z",
+      "last_pushed_at": "2026-12-19T06:28:12.566Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
