@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:50:56.340Z",
+  "generated_at": "2026-12-22T07:53:17.803Z",
   "items": {
     "problem:112": {
       "kind": "problem",
@@ -270,9 +270,9 @@
       "url": "https://www.deep-ml.com/problems/1127",
       "path": "problems/1127-filter-group-and-aggregate-a-dataframe-top-10-by-metric",
       "first_solved_at": "2026-12-22T05:32:47.399Z",
-      "last_pushed_at": "2026-12-22T05:32:47.399Z",
+      "last_pushed_at": "2026-12-22T07:53:15.723Z",
       "language": "python",
-      "lines": 7
+      "lines": 6
     },
     "problem:1128": {
       "kind": "problem",
