@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:11:14.340Z",
+  "generated_at": "2026-12-22T05:32:48.993Z",
   "items": {
     "problem:112": {
       "kind": "problem",
@@ -260,6 +260,19 @@
       "last_pushed_at": "2026-12-19T18:11:12.210Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:1127": {
+      "kind": "problem",
+      "id": "1127",
+      "title": "Filter, Group, and Aggregate a DataFrame (Top-10 by Metric)",
+      "difficulty": "medium",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/1127",
+      "path": "problems/1127-filter-group-and-aggregate-a-dataframe-top-10-by-metric",
+      "first_solved_at": "2026-12-22T05:32:47.399Z",
+      "last_pushed_at": "2026-12-22T05:32:47.399Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
