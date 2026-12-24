@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:54:48.481Z",
+  "generated_at": "2026-12-24T17:13:53.628Z",
   "items": {
     "problem:112": {
       "kind": "problem",
@@ -286,6 +286,19 @@
       "last_pushed_at": "2026-12-24T16:54:47.132Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:1129": {
+      "kind": "problem",
+      "id": "1129",
+      "title": "Merge Multiple DataFrames",
+      "difficulty": "medium",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/1129",
+      "path": "problems/1129-merge-multiple-dataframes",
+      "first_solved_at": "2026-12-24T17:13:52.714Z",
+      "last_pushed_at": "2026-12-24T17:13:52.714Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
