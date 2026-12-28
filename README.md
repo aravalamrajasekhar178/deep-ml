@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**25** solved · 25 problems · 0 labs · 0 math · 0 intuition
+**26** solved · 26 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -37,6 +37,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Outlier Detection and Removal Using IQR Method](https://www.deep-ml.com/problems/355) | medium | 2026-11-04 | [solution](problems/0355-outlier-detection-and-removal-using-iqr-method) |
 | [Principal Component Analysis (PCA) Implementation](https://www.deep-ml.com/problems/19) | medium | 2026-12-28 | [solution](problems/0019-principal-component-analysis-pca-implementation) |
 | [Simple Convolutional 2D Layer](https://www.deep-ml.com/problems/41) | medium | 2026-12-17 | [solution](problems/0041-simple-convolutional-2d-layer) |
+| [3D CNN Forward Pass Implementation](https://www.deep-ml.com/problems/230) | hard | 2026-12-28 | [solution](problems/0230-3d-cnn-forward-pass-implementation) |
 
 ---
 

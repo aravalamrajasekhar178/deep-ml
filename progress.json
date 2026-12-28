@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:28:34.917Z",
+  "generated_at": "2026-12-28T10:59:24.696Z",
   "items": {
     "problem:112": {
       "kind": "problem",
@@ -325,6 +325,19 @@
       "last_pushed_at": "2026-12-28T03:28:34.121Z",
       "language": "python",
       "lines": 35
+    },
+    "problem:230": {
+      "kind": "problem",
+      "id": "230",
+      "title": "3D CNN Forward Pass Implementation",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/230",
+      "path": "problems/0230-3d-cnn-forward-pass-implementation",
+      "first_solved_at": "2026-12-28T10:59:23.377Z",
+      "last_pushed_at": "2026-12-28T10:59:23.377Z",
+      "language": "python",
+      "lines": 52
     }
   }
 }
