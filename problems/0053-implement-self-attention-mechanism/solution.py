@@ -19,10 +19,9 @@ def self_attention(Q, K, V):
     Returns:
         Attention output of shape (seq_len, d_v)
     """
-    # Your code here
-    scores=Q@K.T 
     _,dk=K.shape 
-    scores=scores/np.sqrt(dk) 
-    soft=np.exp(scores)/np.sum(np.exp(scores),keepdims=True,axis=1)
-    return soft@V 
+    score=Q@K.T 
+    score=score/np.sqrt(dk)
+    soft=np.exp(score)/np.sum(np.exp(score),keepdims=True,axis=1)
+    return soft@V
     pass
